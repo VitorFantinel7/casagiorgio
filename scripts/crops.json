@@ -1,0 +1,150 @@
+{
+  "_doc": "Recortes a partir de assets/originals. focal = object-position. Quando chegarem fotos originais, adicione aqui com crop null.",
+  "items": [
+    {
+      "id": "cinamon-tradicional",
+      "src": "story-cardapio-cinamon.png",
+      "crop": {
+        "left": 17,
+        "top": 187,
+        "width": 147,
+        "height": 86
+      },
+      "focal": "50% 45%",
+      "alt": "Cinamon tradicional de brioche enrolado com canela, coberto com glacê branco escorrendo"
+    },
+    {
+      "id": "cinamon-ferrero",
+      "src": "story-cardapio-cinamon.png",
+      "crop": {
+        "left": 17,
+        "top": 287,
+        "width": 147,
+        "height": 89
+      },
+      "focal": "50% 40%",
+      "alt": "Cinamon Ferrero com creme de avelã, bombom Ferrero Rocher e avelãs picadas"
+    },
+    {
+      "id": "cinamon-pistache",
+      "src": "story-cardapio-cinamon.png",
+      "crop": {
+        "left": 17,
+        "top": 390,
+        "width": 147,
+        "height": 88
+      },
+      "focal": "50% 40%",
+      "alt": "Cinamon de pistache com glacê verde e farofa de pistaches por cima"
+    },
+    {
+      "id": "cinamon-caramelo",
+      "src": "story-cardapio-cinamon.png",
+      "crop": {
+        "left": 17,
+        "top": 492,
+        "width": 147,
+        "height": 90
+      },
+      "focal": "50% 40%",
+      "alt": "Cinamon caramelo com calda de caramelo, chocolate derretido e nozes pecã"
+    },
+    {
+      "id": "cookie-mms",
+      "src": "story-monte-sua-caixa-cookies.png",
+      "crop": {
+        "left": 366,
+        "top": 140,
+        "width": 144,
+        "height": 185
+      },
+      "focal": "55% 45%",
+      "alt": "Cookie artesanal com confeitos coloridos e pedaços de chocolate, visto de cima"
+    },
+    {
+      "id": "cookie-escuro",
+      "src": "story-monte-sua-caixa-cookies.png",
+      "crop": {
+        "left": 318,
+        "top": 310,
+        "width": 180,
+        "height": 182
+      },
+      "focal": "50% 50%",
+      "alt": "Cookie de chocolate escuro com nozes e pedaços de chocolate branco"
+    },
+    {
+      "id": "cookie-chocolate",
+      "src": "story-monte-sua-caixa-cookies.png",
+      "crop": {
+        "left": 252,
+        "top": 468,
+        "width": 196,
+        "height": 205
+      },
+      "focal": "40% 62%",
+      "alt": "Cookie com fios de chocolate cruzados por cima, sobre travessa branca"
+    },
+    {
+      "id": "cookies-bandeja",
+      "src": "story-monte-sua-caixa-cookies.png",
+      "crop": {
+        "left": 250,
+        "top": 335,
+        "width": 260,
+        "height": 375
+      },
+      "focal": "55% 50%",
+      "alt": "Travessa branca com cookies artesanais de chocolate"
+    },
+    {
+      "id": "brownie-caramelo",
+      "src": "story-brownie-tub.png",
+      "crop": {
+        "left": 24,
+        "top": 160,
+        "width": 104,
+        "height": 70
+      },
+      "focal": "50% 50%",
+      "alt": "Brownie tub de chocolate e caramelo com cornflake crocante"
+    },
+    {
+      "id": "brownie-pistache",
+      "src": "story-brownie-tub.png",
+      "crop": {
+        "left": 24,
+        "top": 233,
+        "width": 104,
+        "height": 70
+      },
+      "focal": "50% 50%",
+      "alt": "Brownie tub de pistache com brigadeiro branco e pistache tostado"
+    },
+    {
+      "id": "brownie-biscoff",
+      "src": "story-brownie-tub.png",
+      "crop": {
+        "left": 24,
+        "top": 304,
+        "width": 104,
+        "height": 72
+      },
+      "focal": "50% 50%",
+      "alt": "Brownie tub de Biscoff e Nutella com avelãs tostadas"
+    },
+    {
+      "id": "logo-selo",
+      "src": "logo-selo-redondo.png",
+      "crop": {
+        "left": 3,
+        "top": 8,
+        "width": 178,
+        "height": 178
+      },
+      "focal": "50% 50%",
+      "alt": "Selo redondo da Casa Giorgio",
+      "circle": true
+    }
+  ]
+}

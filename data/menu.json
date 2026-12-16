@@ -1,0 +1,142 @@
+{
+  "_nota": "Preços retirados de stories antigos. Confirmar com o cliente antes de publicar.",
+  "categorias": [
+    "Cinamons",
+    "Cookies",
+    "Brownie Tub",
+    "Boxes"
+  ],
+  "produtos": [
+    {
+      "id": "cin-trad",
+      "cat": "Cinamons",
+      "nome": "Cinamon Tradicional",
+      "desc": "Pão brioche enrolado com canela e coberto com glacê tradicional.",
+      "preco": 12,
+      "img": [
+        "cinamon-tradicional"
+      ],
+      "curto": "Tradicional"
+    },
+    {
+      "id": "cin-ferrero",
+      "cat": "Cinamons",
+      "nome": "Cinamon Ferrero",
+      "desc": "Glacê tradicional, creme de avelã e bombons Ferrero Rocher.",
+      "preco": 17,
+      "img": [
+        "cinamon-ferrero"
+      ],
+      "selo": "Mais pedido",
+      "curto": "Ferrero"
+    },
+    {
+      "id": "cin-pistache",
+      "cat": "Cinamons",
+      "nome": "Cinamon Pistache",
+      "desc": "Glacê de pistache e farofa de pistaches tostados.",
+      "preco": 17,
+      "img": [
+        "cinamon-pistache"
+      ],
+      "curto": "Pistache"
+    },
+    {
+      "id": "cin-caramelo",
+      "cat": "Cinamons",
+      "nome": "Cinamon Caramelo",
+      "desc": "Glacê tradicional, calda de caramelo, chocolate derretido e nozes pecã.",
+      "preco": 17,
+      "img": [
+        "cinamon-caramelo"
+      ],
+      "curto": "Caramelo"
+    },
+    {
+      "id": "cookie",
+      "cat": "Cookies",
+      "nome": "Cookie artesanal",
+      "desc": "Monte sua caixa: 1 por R$ 13, 2 por R$ 24 e 3 por R$ 30. O combo se repete a cada 3.",
+      "preco": 13,
+      "combo": {
+        "a_cada": 3,
+        "tabela": [
+          0,
+          13,
+          24
+        ],
+        "valor_combo": 30
+      },
+      "img": [
+        "cookie-escuro-cut"
+      ],
+      "janela": "escura"
+    },
+    {
+      "id": "bt-caramelo",
+      "cat": "Brownie Tub",
+      "nome": "Brownie Tub Chocolate e Caramelo",
+      "desc": "Bites de brownie, creme de chocolate, caramelo salgado, cornflake crunch e flor de sal.",
+      "preco": 22,
+      "img": [
+        "brownie-caramelo"
+      ]
+    },
+    {
+      "id": "bt-pistache",
+      "cat": "Brownie Tub",
+      "nome": "Brownie Tub Pistache",
+      "desc": "Bites de brownie, creme de pistache, brigadeiro branco, cornflake crunch e pistache tostado.",
+      "preco": 26,
+      "img": [
+        "brownie-pistache"
+      ]
+    },
+    {
+      "id": "bt-biscoff",
+      "cat": "Brownie Tub",
+      "nome": "Brownie Tub Biscoff e Nutella",
+      "desc": "Bites de brownie, creme de Biscoff, Nutella, cornflake crunch e avelãs tostadas.",
+      "preco": 25,
+      "img": [
+        "brownie-biscoff"
+      ]
+    },
+    {
+      "id": "box-mex",
+      "cat": "Boxes",
+      "nome": "Box Noite Mexicana",
+      "desc": "Um jantar temático para compartilhar. Valor e data combinados pelo WhatsApp.",
+      "preco": null,
+      "img": []
+    }
+  ],
+  "caixa": {
+    "_nota": "Regra inferida dos stories: 0 especiais R$ 40, 1 ou 2 especiais R$ 50, 3 ou 4 especiais R$ 60. Confirmar.",
+    "tamanho": 4,
+    "sabores": [
+      "cin-trad",
+      "cin-ferrero",
+      "cin-pistache",
+      "cin-caramelo"
+    ],
+    "tradicional": "cin-trad",
+    "faixas": [
+      {
+        "ate_especiais": 0,
+        "preco": 40,
+        "nome": "Caixa 4 Tradicionais"
+      },
+      {
+        "ate_especiais": 2,
+        "preco": 50,
+        "nome": "Caixa 4 Metade e Metade"
+      },
+      {
+        "ate_especiais": 4,
+        "preco": 60,
+        "nome": "Caixa 4 Especiais"
+      }
+    ]
+  }
+}

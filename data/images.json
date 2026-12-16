@@ -1,0 +1,192 @@
+{
+  "cinamon-tradicional": {
+    "w": 588,
+    "h": 344,
+    "widths": [
+      588
+    ],
+    "focal": "50% 45%",
+    "alt": "Cinamon tradicional de brioche enrolado com canela, coberto com glacê branco escorrendo"
+  },
+  "cinamon-ferrero": {
+    "w": 588,
+    "h": 356,
+    "widths": [
+      588
+    ],
+    "focal": "50% 40%",
+    "alt": "Cinamon Ferrero com creme de avelã, bombom Ferrero Rocher e avelãs picadas"
+  },
+  "cinamon-pistache": {
+    "w": 588,
+    "h": 352,
+    "widths": [
+      588
+    ],
+    "focal": "50% 40%",
+    "alt": "Cinamon de pistache com glacê verde e farofa de pistaches por cima"
+  },
+  "cinamon-caramelo": {
+    "w": 588,
+    "h": 360,
+    "widths": [
+      588
+    ],
+    "focal": "50% 40%",
+    "alt": "Cinamon caramelo com calda de caramelo, chocolate derretido e nozes pecã"
+  },
+  "cookie-mms": {
+    "w": 576,
+    "h": 740,
+    "widths": [
+      576
+    ],
+    "focal": "55% 45%",
+    "alt": "Cookie artesanal com confeitos coloridos e pedaços de chocolate, visto de cima"
+  },
+  "cookie-escuro": {
+    "w": 720,
+    "h": 728,
+    "widths": [
+      640,
+      720
+    ],
+    "focal": "50% 50%",
+    "alt": "Cookie de chocolate escuro com nozes e pedaços de chocolate branco"
+  },
+  "cookie-chocolate": {
+    "w": 784,
+    "h": 820,
+    "widths": [
+      640,
+      784
+    ],
+    "focal": "40% 62%",
+    "alt": "Cookie com fios de chocolate cruzados por cima, sobre travessa branca"
+  },
+  "cookies-bandeja": {
+    "w": 1040,
+    "h": 1500,
+    "widths": [
+      640,
+      1040
+    ],
+    "focal": "55% 50%",
+    "alt": "Travessa branca com cookies artesanais de chocolate"
+  },
+  "brownie-caramelo": {
+    "w": 416,
+    "h": 280,
+    "widths": [
+      416
+    ],
+    "focal": "50% 50%",
+    "alt": "Brownie tub de chocolate e caramelo com cornflake crocante"
+  },
+  "brownie-pistache": {
+    "w": 416,
+    "h": 280,
+    "widths": [
+      416
+    ],
+    "focal": "50% 50%",
+    "alt": "Brownie tub de pistache com brigadeiro branco e pistache tostado"
+  },
+  "brownie-biscoff": {
+    "w": 416,
+    "h": 288,
+    "widths": [
+      416
+    ],
+    "focal": "50% 50%",
+    "alt": "Brownie tub de Biscoff e Nutella com avelãs tostadas"
+  },
+  "brownie-biscoff-cut": {
+    "w": 365,
+    "h": 267,
+    "widths": [
+      320,
+      365
+    ],
+    "focal": "50% 50%",
+    "alt": "Brownie tub de Biscoff e Nutella com avelãs tostadas",
+    "alpha": true
+  },
+  "brownie-pistache-cut": {
+    "w": 350,
+    "h": 258,
+    "widths": [
+      320
+    ],
+    "focal": "50% 50%",
+    "alt": "Brownie tub de pistache com brigadeiro branco e pistache tostado",
+    "alpha": true
+  },
+  "cinamon-caramelo-cut": {
+    "w": 509,
+    "h": 360,
+    "widths": [
+      320,
+      509
+    ],
+    "focal": "50% 50%",
+    "alt": "Cinamon caramelo com calda de caramelo, chocolate derretido e nozes pecã",
+    "alpha": true
+  },
+  "cinamon-ferrero-cut": {
+    "w": 498,
+    "h": 356,
+    "widths": [
+      320,
+      498
+    ],
+    "focal": "50% 50%",
+    "alt": "Cinamon Ferrero com creme de avelã, bombom Ferrero Rocher e avelãs picadas",
+    "alpha": true
+  },
+  "cinamon-pistache-cut": {
+    "w": 497,
+    "h": 352,
+    "widths": [
+      320,
+      497
+    ],
+    "focal": "50% 50%",
+    "alt": "Cinamon de pistache com glacê verde e farofa de pistaches por cima",
+    "alpha": true
+  },
+  "cinamon-tradicional-cut": {
+    "w": 493,
+    "h": 344,
+    "widths": [
+      320,
+      493
+    ],
+    "focal": "50% 50%",
+    "alt": "Cinamon tradicional de brioche enrolado com canela, coberto com glacê branco escorrendo",
+    "alpha": true
+  },
+  "cookie-chocolate-cut": {
+    "w": 725,
+    "h": 777,
+    "widths": [
+      320,
+      640,
+      725
+    ],
+    "focal": "50% 50%",
+    "alt": "Cookie com fios de chocolate cruzados por cima, sobre travessa branca",
+    "alpha": true
+  },
+  "cookie-escuro-cut": {
+    "w": 665,
+    "h": 701,
+    "widths": [
+      320,
+      640
+    ],
+    "focal": "50% 50%",
+    "alt": "Cookie de chocolate escuro com nozes e pedaços de chocolate branco",
+    "alpha": true
+  }
+}

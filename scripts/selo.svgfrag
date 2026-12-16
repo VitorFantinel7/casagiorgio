@@ -1,0 +1,22 @@
+<defs>
+ <linearGradient id="sg-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9d39c"/><stop offset=".5" stop-color="#c49a52"/><stop offset="1" stop-color="#8e6a2f"/></linearGradient>
+ <linearGradient id="sg-cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3e2"/><stop offset="1" stop-color="#d9c7a0"/></linearGradient>
+ <radialGradient id="sg-bg" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#1d222c"/><stop offset="1" stop-color="#0d1015"/></radialGradient>
+</defs>
+<circle cx="200" cy="200" r="198" fill="url(#sg-bg)"/>
+<circle cx="200" cy="200" r="186" fill="none" stroke="url(#sg-gold)" stroke-width="2.4"/>
+<circle cx="200" cy="200" r="179" fill="none" stroke="url(#sg-gold)" stroke-width=".8" opacity=".7"/>
+<g transform="translate(176 66)"><rect width="16" height="11" fill="#1e8a48"/><rect x="16" width="16" height="11" fill="#f4efe6"/><rect x="32" width="16" height="11" fill="#c8202f"/><rect width="48" height="11" fill="none" stroke="url(#sg-gold)" stroke-width="1"/></g>
+<text x="200" y="114" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="30" letter-spacing="10" fill="url(#sg-cream)">CASA</text>
+<path d="M112 108h34M254 108h34" stroke="url(#sg-gold)" stroke-width="1.2"/><circle cx="110" cy="108" r="2" fill="#c49a52"/><circle cx="290" cy="108" r="2" fill="#c49a52"/>
+<text transform="translate(200 198) scale(1 1.2)" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="84" textLength="272" lengthAdjust="spacingAndGlyphs" fill="url(#sg-cream)" stroke="url(#sg-cream)" stroke-width="1.1">GIORGIO</text>
+<path d="M150 214c14-6 30-6 44 0 4 2 8 2 12 0 14-6 30-6 44 0" fill="none" stroke="url(#sg-gold)" stroke-width="1.2"/><circle cx="200" cy="214" r="2.4" fill="#c49a52"/>
+<text x="200" y="246" text-anchor="middle" font-family="Jost, sans-serif" font-weight="500" font-size="14.5" letter-spacing="3.2" fill="url(#sg-gold)">GASTRONOMIA ARTESANAL</text>
+<path d="M92 268h22M286 268h22" stroke="url(#sg-gold)" stroke-width="1"/>
+<text x="200" y="274" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="19" fill="#e9dfc9">da nossa casa para a sua</text>
+<g transform="translate(128 288) scale(1.2)" fill="#7d8b4e"><path d="M2 22C30 12 70 8 118 14" fill="none" stroke="#a98a4c" stroke-width="1.4"/>
+<path d="M18 18c-3-8 1-14 9-17 0 8-4 13-9 17Z"/><path d="M26 17c5 5 13 6 19 3-5-5-12-6-19-3Z" fill="#96a463"/>
+<path d="M44 13c-1-8 4-13 12-15-1 8-6 12-12 15Z"/><path d="M54 13c6 5 14 5 20 1-6-5-13-5-20-1Z" fill="#96a463"/>
+<path d="M74 11c0-8 5-12 13-13-2 7-7 11-13 13Z"/><path d="M84 12c6 4 13 4 18 0-5-4-12-4-18 0Z" fill="#96a463"/>
+<path d="M98 13c1-7 6-10 12-11-2 6-6 9-12 11Z"/>
+<ellipse cx="62" cy="21" rx="3.2" ry="4" fill="#4b5a2b"/><ellipse cx="90" cy="19" rx="3" ry="3.8" fill="#4b5a2b"/><ellipse cx="36" cy="22" rx="2.8" ry="3.6" fill="#4b5a2b"/></g>

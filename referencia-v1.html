@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa Giorgio · Gastronomia Artesanal</title>
+<meta name="claude:search" content="Landing page de uma confeitaria artesanal com cinamons, cookies e boxes temáticos. Tem cardápio interativo com carrinho que monta o pedido e abre o WhatsApp com a mensagem pronta. Visual creme, marrom e verde-oliva com elementos em 3D, parallax e animações de scroll.">
+<style>
+:root{color-scheme:light dark;--bg:#f6efe4;--bg2:#efe3d0;--ink:#3b2418;--mute:#7a6455;--car:#b5773e;--oli:#5c6b3c;--card:#fffaf2;--line:rgba(59,36,24,.14);--pt:env(safe-area-inset-top,0px);--pb:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a120d;--bg2:#24180f;--ink:#f3e8d8;--mute:#b9a690;--car:#d99a5b;--oli:#9db06a;--card:#2a1d14;--line:rgba(243,232,216,.14)}}
+:root[data-theme="dark"]{--bg:#1a120d;--bg2:#24180f;--ink:#f3e8d8;--mute:#b9a690;--car:#d99a5b;--oli:#9db06a;--card:#2a1d14;--line:rgba(243,232,216,.14)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Jost","Helvetica Neue",Arial,sans-serif;line-height:1.6;overflow-x:hidden;padding-top:var(--pt);padding-bottom:var(--pb)}
+.serif,h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05}
+.script{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--car)}
+nav{position:fixed;top:var(--pt);left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px)}
+nav b{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;letter-spacing:.14em}
+.btn{display:inline-flex;gap:8px;align-items:center;padding:13px 28px;border-radius:40px;border:1px solid var(--ink);color:var(--ink);background:transparent;text-decoration:none;font:500 13px/1 inherit;font-family:inherit;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.35s}
+.btn:hover,.btn.fill{background:var(--ink);color:var(--bg);transform:translateY(-2px)}
+.btn.wa{background:#25a244;border-color:#25a244;color:#fff;width:100%;justify-content:center;padding:16px}
+section{padding:13vh 6vw;max-width:1180px;margin:auto;position:relative}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;padding-top:14vh}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.hero .btns{justify-content:center}}
+.eyebrow{font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--oli);display:block;margin-bottom:16px}
+h1{font-size:clamp(52px,9vw,108px)}
+.hero p{color:var(--mute);max-width:430px;margin:20px 0 30px}
+@media(max-width:800px){.hero p{margin-inline:auto}}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.scene{perspective:1000px;display:grid;place-items:center;min-height:340px}
+.rig{position:relative;width:min(360px,80vw);aspect-ratio:1;transform-style:preserve-3d;transition:transform .15s ease-out}
+.rig>*{position:absolute;transition:transform .15s ease-out}
+.plate{inset:6%;border-radius:50%;background:radial-gradient(circle,#fffaf2,#e9dcc6);box-shadow:0 40px 70px rgba(59,36,24,.35);transform:translateZ(0)}
+.roll{inset:14%;transform:translateZ(70px)}
+.roll svg{width:100%;height:100%;filter:drop-shadow(0 18px 18px rgba(59,36,24,.35))}
+.lf{width:20%;aspect-ratio:1/2;background:var(--oli);border-radius:100% 0;opacity:.85}
+.lf.a{left:-2%;top:10%;transform:translateZ(120px) rotate(-30deg)}
+.lf.b{right:0;bottom:6%;transform:translateZ(100px) rotate(140deg);width:16%}
+.chip{padding:6px 14px;border-radius:30px;background:var(--card);border:1px solid var(--line);font-size:12px;letter-spacing:.1em;box-shadow:0 10px 24px rgba(59,36,24,.2)}
+.chip.a{right:-4%;top:14%;transform:translateZ(140px)}
+.chip.b{left:-4%;bottom:14%;transform:translateZ(110px)}
+.marq{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:16px 0;background:var(--bg2)}
+.marq div{display:inline-block;animation:mq 30s linear infinite;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-style:italic}
+.marq span{margin:0 26px;color:var(--car)}
+@keyframes mq{to{transform:translateX(-50%)}}
+h2{font-size:clamp(36px,5.5vw,64px);margin-bottom:12px}
+.lead{color:var(--mute);max-width:520px;margin-bottom:40px}
+.rv{opacity:0;transform:translateY(46px);filter:blur(5px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none;filter:none}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.tabs button{padding:10px 20px;border-radius:30px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:14px;cursor:pointer;transition:.3s}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+.menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;perspective:1000px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .3s;display:flex;flex-direction:column;gap:8px}
+.it:hover{box-shadow:0 26px 50px rgba(59,36,24,.18)}
+.it .em{font-size:44px;transform:translateZ(40px);display:block}
+.it h3{font-size:28px;transform:translateZ(25px)}
+.it p{color:var(--mute);font-size:14px;flex:1}
+.it .pr{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;color:var(--car)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:18px;cursor:pointer;transition:.2s}
+.qty button:hover{background:var(--ink);color:var(--bg)}
+.qty b{min-width:18px;text-align:center}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+@media(max-width:760px){.story{grid-template-columns:1fr}}
+.box3d{perspective:900px;display:grid;place-items:center;height:320px}
+.box{width:200px;height:200px;position:relative;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(35deg);transition:transform .2s}
+.box i{position:absolute;inset:0;display:grid;place-items:center;border:1px solid rgba(59,36,24,.3);font:italic 500 20px "Cormorant Garamond",Georgia,serif;color:#3b2418;text-align:center;padding:10px}
+.box i:nth-child(1){background:#f6efe4;transform:translateZ(100px)}
+.box i:nth-child(2){background:#e9dcc6;transform:rotateY(90deg) translateZ(100px)}
+.box i:nth-child(3){background:#dccbb0;transform:rotateX(90deg) translateZ(100px)}
+.box i:nth-child(4){background:#e9dcc6;transform:rotateY(-90deg) translateZ(100px)}
+.box i:nth-child(5){background:#cdb893;transform:rotateY(180deg) translateZ(100px)}
+.fab{position:fixed;right:18px;bottom:calc(18px + var(--pb));z-index:40;background:var(--ink);color:var(--bg);border:0;border-radius:40px;padding:15px 22px;font:500 14px inherit;font-family:inherit;cursor:pointer;box-shadow:0 14px 34px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center;transition:.3s}
+.fab.bump{transform:scale(1.12)}
+.drawer{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.3s}
+.drawer.on{opacity:1;pointer-events:auto}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(440px,100%);background:var(--bg);padding:calc(24px + var(--pt)) 24px calc(24px + var(--pb));overflow:auto;transform:translateX(100%);transition:.4s cubic-bezier(.2,.8,.2,1)}
+.drawer.on .panel{transform:none}
+.panel h3{font-size:34px;margin-bottom:14px}
+.cl{border-bottom:1px solid var(--line);padding:10px 0;display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.tot{display:flex;justify-content:space-between;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;margin:16px 0}
+.panel label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:12px 0 4px}
+.panel input,.panel textarea,.panel select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+.x{position:absolute;right:18px;top:calc(14px + var(--pt));background:none;border:0;color:var(--ink);font-size:28px;cursor:pointer}
+footer{text-align:center;padding:50px 6vw 120px;color:var(--mute);font-size:14px;background:var(--bg2)}
+footer a{color:var(--car);text-decoration:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}}
+</style>
+</head>
+<body>
+<nav><b>GIORGIO</b><a class="btn" href="#cardapio">Cardápio</a></nav>
+<main>
+<section class="hero">
+ <div>
+  <span class="eyebrow">Gastronomia artesanal · Santo Antônio da Patrulha</span>
+  <h1>Da nossa casa <span class="script">para a sua.</span></h1>
+  <p>Receitas para reunir, momentos para compartilhar. Cinamons, cookies e boxes feitos sob encomenda.</p>
+  <div class="btns"><a class="btn fill" href="#cardapio">Fazer meu pedido</a><a class="btn" href="https://www.instagram.com/casagiorgiosap/" target="_blank" rel="noopener">@casagiorgiosap</a></div>
+ </div>
+ <div class="scene"><div class="rig" id="rig">
+  <div class="plate"></div>
+  <div class="roll" id="roll"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><radialGradient id="g" cx="40%" cy="35%"><stop offset="0" stop-color="#f7dcae"/><stop offset="1" stop-color="#c98a4a"/></radialGradient></defs><circle cx="100" cy="100" r="92" fill="url(#g)"/><path d="M100 100m0 -8a8 8 0 1 1-8 8a20 20 0 1 1 20 20a34 34 0 1 1-34-34a48 48 0 1 1 48 48a62 62 0 1 1-62-62a76 76 0 1 1 76 76" fill="none" stroke="#7a4420" stroke-width="7" stroke-linecap="round"/><path d="M30 60q20-22 50-26q30-6 60 8q30 14 34 44q-20-8-34 0q-14-12-34-2q-18-14-40 2q-22-6-36-26z" fill="#fff6e6" opacity=".9"/></svg></div>
+  <div class="lf a"></div><div class="lf b"></div>
+  <div class="chip a">cinamon</div><div class="chip b">cookie</div>
+ </div></div>
+</section>
+<div class="marq"><div id="mq"></div></div>
+
+<section id="cardapio">
+ <h2 class="rv">Cardápio</h2>
+ <p class="lead rv">Escolha, monte sua caixa e envie o pedido direto no WhatsApp, já com tudo anotado.</p>
+ <div class="tabs rv" id="tabs"></div>
+ <div class="menu" id="menu"></div>
+ <p class="note">Produção sob encomenda. Entrega grátis programada no centro. Valores sujeitos a alteração.</p>
+</section>
+
+<section class="story">
+ <div class="rv"><span class="eyebrow">Nossa mesa</span><h2>Mais do que <span class="script">um jantar.</span></h2><p class="lead" style="margin-bottom:24px">Os boxes temáticos transformam a sexta-feira em uma experiência para compartilhar. O primeiro foi a Noite Mexicana. Passe o mouse e gire a caixa.</p><a class="btn" href="#cardapio" data-tab="Boxes">Ver boxes</a></div>
+ <div class="box3d rv" id="b3"><div class="box"><i>Casa<br>Giorgio</i><i>da nossa casa<br>para a sua</i><i>✦</i><i>gastronomia<br>artesanal</i><i>Giorgio</i></div></div>
+</section>
+</main>
+<footer><div class="serif" style="font-size:28px;color:var(--ink)">Casa Giorgio</div>Gastronomia artesanal · Santo Antônio da Patrulha/RS<br><a href="https://www.instagram.com/casagiorgiosap/" target="_blank" rel="noopener">@casagiorgiosap</a> · <a href="https://wa.me/555180531366" target="_blank" rel="noopener">WhatsApp (51) 8053-1366</a></footer>
+
+<button class="fab" id="fab" aria-label="Abrir pedido">🛍 Meu pedido <b id="cn">0</b> · <span id="ct">R$ 0,00</span></button>
+<div class="drawer" id="dr"><div class="panel">
+ <button class="x" id="cx" aria-label="Fechar">×</button>
+ <h3>Meu pedido</h3><div id="cl"></div>
+ <div class="tot"><span>Total</span><span id="tt">R$ 0,00</span></div>
+ <label for="nm">Seu nome</label><input id="nm" autocomplete="name">
+ <label for="md">Receber</label><select id="md"><option>Entrega no centro (grátis)</option><option>Retirada</option><option>Outro endereço (combinar)</option></select>
+ <label for="ad">Endereço / bairro</label><input id="ad" autocomplete="street-address">
+ <label for="dt">Data desejada</label><input id="dt" type="date">
+ <label for="ob">Observações</label><textarea id="ob" rows="2"></textarea>
+ <p class="note" id="er" style="color:#c0392b"></p>
+ <button class="btn wa" id="send">Enviar pedido no WhatsApp</button>
+</div></div>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var fmt=function(v){return 'R$ '+v.toFixed(2).replace('.',',')};
+var cookieP=function(n){return Math.floor(n/3)*30+[0,13,24][n%3]};
+var P=[
+ {id:'t',c:'Cinamons',e:'🥐',n:'Cinamon Tradicional',d:'Pão brioche enrolado com canela e glacê tradicional.',p:12},
+ {id:'f',c:'Cinamons',e:'🍫',n:'Cinamon Ferrero',d:'Glacê tradicional, creme de avelã e bombons Ferrero Rocher.',p:17},
+ {id:'p',c:'Cinamons',e:'🌿',n:'Cinamon Pistache',d:'Glacê de pistache e farofa de pistaches.',p:17},
+ {id:'c',c:'Cinamons',e:'🍯',n:'Cinamon Caramelo',d:'Glacê tradicional, calda de caramelo, chocolate derretido e nozes pecans.',p:17},
+ {id:'c4t',c:'Caixas',e:'📦',n:'Caixa 4 Tradicionais',d:'Quatro cinamons tradicionais.',p:40},
+ {id:'c4m',c:'Caixas',e:'📦',n:'Caixa 4 Metade/Metade',d:'Dois tradicionais e dois especiais.',p:50},
+ {id:'c4e',c:'Caixas',e:'📦',n:'Caixa 4 Especiais',d:'Quatro cinamons especiais.',p:60},
+ {id:'ck',c:'Cookies',e:'🍪',n:'Cookie artesanal',d:'Monte sua caixa: 1 por R$ 13, 2 por R$ 24, 3 por R$ 30.',p:13,combo:1},
+ {id:'bx',c:'Boxes',e:'🇲🇽',n:'Box Noite Mexicana',d:'Mais do que um jantar. Valor e disponibilidade combinados pelo WhatsApp.',p:0}
+];
+var Q={},cats=['Todos','Cinamons','Caixas','Cookies','Boxes'],cur='Todos';
+var tabs=$('#tabs'),menu=$('#menu');
+cats.forEach(function(c){var b=document.createElement('button');b.textContent=c;b.onclick=function(){cur=c;draw()};tabs.appendChild(b)});
+function line(p){var q=Q[p.id]||0;return p.combo?cookieP(q):p.p*q}
+function draw(){
+ tabs.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.textContent===cur)});
+ menu.innerHTML='';
+ P.filter(function(p){return cur==='Todos'||p.c===cur}).forEach(function(p){
+  var d=document.createElement('div');d.className='it';
+  d.innerHTML='<span class="em">'+p.e+'</span><h3>'+p.n+'</h3><p>'+p.d+'</p><div class="row"><span class="pr">'+(p.p?fmt(p.p):'Sob consulta')+'</span><span class="qty"><button aria-label="Remover">−</button><b>'+(Q[p.id]||0)+'</b><button aria-label="Adicionar">+</button></span></div>';
+  var bs=d.querySelectorAll('button');bs[0].onclick=function(){chg(p.id,-1)};bs[1].onclick=function(){chg(p.id,1)};
+  d.addEventListener('pointermove',function(e){var r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;d.style.transform='rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg)'});
+  d.addEventListener('pointerleave',function(){d.style.transform=''});
+  menu.appendChild(d)});
+ sum()}
+function chg(id,v){Q[id]=Math.max(0,(Q[id]||0)+v);draw();$('#fab').classList.add('bump');setTimeout(function(){$('#fab').classList.remove('bump')},180)}
+function sum(){var n=0,t=0,h='';P.forEach(function(p){var q=Q[p.id]||0;if(q){n+=q;t+=line(p);h+='<div class="cl"><span>'+q+'x '+p.n+'</span><span>'+(p.p?fmt(line(p)):'a combinar')+'</span></div>'}});
+ $('#cn').textContent=n;$('#ct').textContent=fmt(t);$('#tt').textContent=fmt(t);$('#cl').innerHTML=h||'<p class="note">Seu pedido está vazio.</p>';return{n:n,t:t}}
+var dr=$('#dr');$('#fab').onclick=function(){dr.classList.add('on')};$('#cx').onclick=function(){dr.classList.remove('on')};
+dr.addEventListener('click',function(e){if(e.target===dr)dr.classList.remove('on')});
+$('#send').onclick=function(){
+ var s=sum(),nm=$('#nm').value.trim(),er=$('#er');
+ if(!s.n){er.textContent='Adicione ao menos um item.';return}
+ if(!nm){er.textContent='Informe seu nome.';return}
+ er.textContent='';
+ var L=['Olá, Casa Giorgio! 😊','Me chamo *'+nm+'* e gostaria de fazer um pedido:',''];
+ P.forEach(function(p){var q=Q[p.id]||0;if(q)L.push('• '+q+'x '+p.n+' — '+(p.p?fmt(line(p)):'a combinar')) });
+ L.push('','*Total:* '+fmt(s.t),'*Receber:* '+$('#md').value);
+ if($('#ad').value.trim())L.push('*Endereço:* '+$('#ad').value.trim());
+ var dt=$('#dt').value;if(dt)L.push('*Data desejada:* '+dt.split('-').reverse().join('/'));
+ if($('#ob').value.trim())L.push('*Obs:* '+$('#ob').value.trim());
+ L.push('','Aguardo a confirmação. Obrigado! 🤎');
+ window.open('https://wa.me/555180531366?text='+encodeURIComponent(L.join('\n')),'_blank','noopener')};
+document.querySelectorAll('[data-tab]').forEach(function(a){a.onclick=function(){cur=a.dataset.tab;draw()}});
+// marquee
+var w=['cinamon','cookie','box temático','feito sob encomenda','da nossa casa para a sua'],h='';for(var i=0;i<8;i++)w.forEach(function(x){h+='<span>✦</span>'+x});$('#mq').innerHTML=h+h;
+// hero 3D + scroll
+var rig=$('#rig'),roll=$('#roll');
+addEventListener('pointermove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;rig.style.transform='rotateY('+x*22+'deg) rotateX('+(-y*18)+'deg)'});
+addEventListener('scroll',function(){var s=scrollY;roll.style.rotate=(s*.25)+'deg';rig.parentNode.style.translate='0 '+Math.min(s*.12,80)+'px'},{passive:true});
+// caixa 3D
+var b3=$('#b3'),bx=b3.firstChild;b3.addEventListener('pointermove',function(e){var r=b3.getBoundingClientRect();bx.style.transform='rotateX('+(-24+((e.clientY-r.top)/r.height-.5)*40)+'deg) rotateY('+(35+((e.clientX-r.left)/r.width-.5)*120)+'deg)'});
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+draw();
+})();
+</script>
+</body>
+</html>
